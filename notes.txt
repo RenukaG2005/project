@@ -1,0 +1,9 @@
+routing in Express
+------------------
+Routing in express is nothing but it refers to how your application responds to client request
+(from browser, postman etc) for a specific URL endpoint and HTTP method
+
+syntax of a route
+-----------------
+
+app.METHOD(path, handler);
